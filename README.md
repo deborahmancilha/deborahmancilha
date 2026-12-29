@@ -19,7 +19,7 @@ Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inte
   <img src="assets/divider.gif" alt="Divisória entre português e inglês">
 </p>
 
-### 🎓 Formação acadêmica
+###  Formação acadêmica
 
 | Formação | Instituição | Status |
 | --- | --- | --- |
@@ -27,7 +27,8 @@ Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inte
 | Análise e Desenvolvimento de Sistemas | UNIP | Concluído |
 |  Design Gráfico | Universidade Cruzeiro do Sul | Concluído |
 
-### 📜 Certificações e formação complementar
+### 
+Certificações e formação complementar
 
 | Qualificação | Instituição |
 | --- | --- |
@@ -56,7 +57,7 @@ I am a Senior QA professional focused on quality engineering, test automation, a
   <img src="assets/divider.gif" alt="Section divider">
 </p>
 
-### 🎓 Education
+### Education
 
 | Degree | Institution | Status |
 | --- | --- | --- |
@@ -64,12 +65,17 @@ I am a Senior QA professional focused on quality engineering, test automation, a
 | Systems Analysis and Development | UNIP | Completed |
 | Graphic Design | Universidade Cruzeiro do Sul | Completed |
 
-### 📜 Certifications and Additional Training
+### 
+Certifications and Additional Training
 
 | Qualification | Institution |
 | --- | --- |
 | Scrum Foundation Professional Certificate (SFPC) | CertiProf |
 | CTFL Preparation Course | Iterasys |
+
+<p align="center">
+  <img src="assets/divider.gif" alt="Section divider">
+</p>
 
 
 
