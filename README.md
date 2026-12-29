@@ -1,6 +1,7 @@
+![Deborah Mancilha | Quality Assurance | QA Engineer | AI](assets/banner.webp)
+
 ### Olá, eu sou a Deborah Mancilha 🧚
 
- 
 ## Sobre mim
 
 Sou profissional de Quality Assurance com 5 anos de experiência em testes manuais e automatizados para aplicações web, mobile, APIs e sistemas BPM, atuando em todo o ciclo de qualidade do software.
