@@ -1,8 +1,10 @@
 ![Deborah Mancilha | Quality Assurance | QA Engineer | AI](assets/banner.webp)
+
 [🇧🇷]
 ### Olá, eu sou a Deborah Mancilha 🐞🔍
 
 Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inteligência artificial aplicada ao desenvolvimento e processos. Tenho formação em tecnologia e design, unindo pensamento analítico, criatividade e visão sistêmica.
+
 
 | Área | Na prática |
 | --- | --- |
@@ -12,6 +14,7 @@ Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inte
 | 🤖 **Artificial Intelligence** | IA aplicada à engenharia de qualidade, desenvolvimento de agentes, skills e fluxos inteligentes |
 | 🚀 **Quality Engineering** | Integração de testes em pipelines CI/CD, melhoria contínua e evolução da arquitetura de testes |
 
+
 <p align="center">
   <img src="assets/divider.gif" alt="Divisória entre português e inglês">
 </p>
@@ -20,6 +23,7 @@ Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inte
 ### Hi, I'm Deborah Mancilha 🐞🔍
 
 I am a Senior QA professional focused on quality engineering, test automation, and artificial intelligence applied to development and processes. I have a background in technology and design, combining analytical thinking, creativity, and systems thinking.
+
 
 | Area | In practice |
 | --- | --- |
