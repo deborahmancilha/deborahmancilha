@@ -19,6 +19,25 @@ Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inte
   <img src="assets/divider.gif" alt="Divisória entre português e inglês">
 </p>
 
+### 🎓 Formação acadêmica
+
+| Formação | Instituição | Status |
+| --- | --- | --- |
+| Pós-graduação em Engenharia de Qualidade e Teste de Software | PUC Minas | Em andamento |
+| Análise e Desenvolvimento de Sistemas | UNIP | Concluído |
+|  Design Gráfico | Universidade Cruzeiro do Sul | Concluído |
+
+### 📜 Certificações e formação complementar
+
+| Qualificação | Instituição |
+| --- | --- |
+| Scrum Foundation Professional Certificate (SFPC) | CertiProf |
+| Preparatório CTFL | Iterasys |
+
+<p align="center">
+  <img src="assets/divider.gif" alt="Divisória entre português e inglês">
+</p>
+
 [**🇺🇸**]
 ### Hi, I'm Deborah Mancilha 🐞🔍
 
@@ -32,6 +51,25 @@ I am a Senior QA professional focused on quality engineering, test automation, a
 | 🛠️ **QA Tooling & Operations** | REST APIs, SQL, version control, traceability, quality metrics, and test management with Postman, Tableplus, Git, and Jira |
 | 🤖 **Artificial Intelligence** | AI applied to quality engineering, development of agents, skills, and intelligent workflows |
 | 🚀 **Quality Engineering** | Test integration into CI/CD pipelines, continuous improvement, and evolution of test architecture |
+
+<p align="center">
+  <img src="assets/divider.gif" alt="Section divider">
+</p>
+
+### 🎓 Education
+
+| Degree | Institution | Status |
+| --- | --- | --- |
+| Postgraduate Program in Quality Engineering and Software Testing | PUC Minas | In progress |
+| Systems Analysis and Development | UNIP | Completed |
+| Graphic Design | Universidade Cruzeiro do Sul | Completed |
+
+### 📜 Certifications and Additional Training
+
+| Qualification | Institution |
+| --- | --- |
+| Scrum Foundation Professional Certificate (SFPC) | CertiProf |
+| CTFL Preparation Course | Iterasys |
 
 
 
