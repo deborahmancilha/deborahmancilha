@@ -1,31 +1,34 @@
 ![Deborah Mancilha | Quality Assurance | QA Engineer | AI](assets/banner.webp)
+[🇧🇷]
+### Olá, eu sou a Deborah Mancilha 🐞🔍
 
-### Olá, eu sou a Deborah Mancilha 🧚
+Sou QA Sênior com foco em engenharia de qualidade, automação de testes e inteligência artificial aplicada ao desenvolvimento e processos. Tenho formação em tecnologia e design, unindo pensamento analítico, criatividade e visão sistêmica.
 
-## Sobre mim
+| Área | Na prática |
+| --- | --- |
+| 🔍 **Quality Assurance** | Modelagem e estratégia de testes, análise de riscos, prevenção de defeitos e investigação de causa raiz |
+| ⚙️ **Test Automation** | Desenvolvimento e manutenção de soluções de automação com Robot Framework, Maestro, Playwright e Python |
+| 🛠️ **QA Tooling & Operations** | API REST, SQL, versionamento, rastreabilidade, métricas de qualidade e gestão de testes com Postman, Tableplus, Git e Jira |
+| 🤖 **Artificial Intelligence** | IA aplicada à engenharia de qualidade, desenvolvimento de agentes, skills e fluxos inteligentes |
+| 🚀 **Quality Engineering** | Integração de testes em pipelines CI/CD, melhoria contínua e evolução da arquitetura de testes |
 
-Sou profissional de Quality Assurance com 5 anos de experiência em testes manuais e automatizados para aplicações web, mobile, APIs e sistemas BPM, atuando em todo o ciclo de qualidade do software.
+<p align="center">
+  <img src="assets/divider.gif" alt="Divisória entre português e inglês">
+</p>
 
-Tenho experiência na criação e manutenção de testes automatizados utilizando Robot Framework, além de atuação com Postman, SQL, Git, Jira, análise de requisitos, investigação de defeitos e validação funcional. Gosto de entender profundamente o funcionamento do sistema para identificar riscos e garantir entregas confiáveis.
+[**🇺🇸**]
+### Hi, I'm Deborah Mancilha 🐞🔍
 
-Nos últimos anos participei da evolução dos processos de QA, contribuindo para padronização de testes, melhoria de fluxos, implementação de tecnologias e aumento da qualidade das entregas.
+I am a Senior QA professional focused on quality engineering, test automation, and artificial intelligence applied to development and processes. I have a background in technology and design, combining analytical thinking, creativity, and systems thinking.
 
-Também utilizo ferramentas de Inteligência Artificial no dia a dia, como Claude Code e Codex, para acelerar análise de código, criação de testes automatizados, revisão de scripts, investigação de bugs e ganho de produtividade no desenvolvimento de soluções de QA.
+| Area | In practice |
+| --- | --- |
+| 🔍 **Quality Assurance** | Test design and strategy, risk analysis, defect prevention, and root cause investigation |
+| ⚙️ **Test Automation** | Development and maintenance of automation solutions with Robot Framework, Maestro, Playwright, and Python |
+| 🛠️ **QA Tooling & Operations** | REST APIs, SQL, version control, traceability, quality metrics, and test management with Postman, Tableplus, Git, and Jira |
+| 🤖 **Artificial Intelligence** | AI applied to quality engineering, development of agents, skills, and intelligent workflows |
+| 🚀 **Quality Engineering** | Test integration into CI/CD pipelines, continuous improvement, and evolution of test architecture |
 
-### Principais tecnologias
-
-- Robot Framework
-- Selenium e Browser
-- Cypress
-- Postman
-- SQL
-- Git
-- Jira
-- APIs REST
-- Testes Manuais
-- Testes Automatizados
-- Claude Code
-- OpenAI Codex
 
 
 
